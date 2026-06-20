@@ -1,0 +1,6 @@
+{
+  "name": "AstraVoice",
+  "description": "Sleek and futuristic AI Voice Assistant with offline and online capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

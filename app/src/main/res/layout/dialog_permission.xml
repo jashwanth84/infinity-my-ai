@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_glass_card"
+    android:backgroundTint="#1F2438"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_margin="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Permissions Needed"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="AstraVoice requires the following access privileges to function as your fully-automated Offline &amp; Online companion:"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="• Microphone (Audio): Listens to offline and online vocal prompts.\n• Camera &amp; Flashlight: Runs flashlight commands.\n• Contacts &amp; Call Phone: Places direct calls on your behalf.\n• Notifications: Informs you when continuous wake-word triggers are active."
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:layout_marginBottom="20dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/btnPermissionCancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dismiss"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:textColor="@color/text_muted"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btnPermissionGrant"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Configure Now"
+            style="@style/Widget.Material3.Button"
+            android:backgroundTint="@color/neon_cyan"
+            android:textColor="@color/black" />
+    </LinearLayout>
+</LinearLayout>
